@@ -1,0 +1,181 @@
+{
+  "personal_info": {
+    "name": "Ojasva Srivastava",
+    "email": "ojasva22@gmail.com",
+    "phone": "+1 (929) 509-5728",
+    "location": "North Reading, MA, USA",
+    "linkedin": "https://linkedin.com/in/ojasva-srivastava/",
+    "github": "",
+    "portfolio": "",
+    "summary": "Backend Engineer specializing in scalable systems, microservices, and AI-driven tooling. Experienced at Amazon and Walmart with expertise in building high-performance distributed systems, GenAI applications, and ensuring 99.99% uptime for critical services. Strong background in cloud infrastructure, LLM/agent systems, and DevOps practices."
+  },
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "title": "Software Engineer Intern",
+      "location": "North Reading, MA, USA",
+      "start_date": "May 2025",
+      "end_date": "August 2025",
+      "description": "Built GenAI-powered tools and infrastructure for internal developer productivity and incident management",
+      "achievements": [
+        "Built a GenAI-powered CLI assistant (LangChain + Bedrock Titan + Guardrails) that automated log debugging and doc retrieval, ensuring safe responses and cutting incident resolution time by 40%",
+        "Developed a parallelized embedding pipeline (Titan → S3 Vector Store + OpenSearch KNN) that accelerated semantic log similarity search 3× faster across millions of records",
+        "Integrated domain RAG pipelines for root-cause tracing and system knowledge retrieval, improving developer triage accuracy",
+        "Developed context-aware multi-step LLM interactions using DynamoDB as a short-term session memory store",
+        "Partnered with service owners to integrate the AI assistant into internal incident workflows, improving root-cause coverage"
+      ],
+      "technologies": ["LangChain", "AWS Bedrock", "Titan", "DynamoDB", "S3", "OpenSearch", "RAG", "Guardrails", "Python"]
+    },
+    {
+      "company": "Walmart",
+      "title": "Software Engineer III",
+      "location": "Bengaluru, KA, India",
+      "start_date": "August 2022",
+      "end_date": "August 2024",
+      "description": "Owned and operated Tier-0 microservices powering Walmart Canada's customer orders with focus on reliability, scalability, and performance",
+      "achievements": [
+        "Owned and operated a Tier-0 microservice powering Walmart Canada's customer orders, ensuring 99.99% uptime and zero critical downtime incidents across millions of users",
+        "Designed and deployed a new backend microservice with dynamic filtering and caching, boosting search conversion rates by 20%",
+        "Embedded regression, integration, and load testing directly into CI/CD pipelines (Jenkins + JUnit + JMeter), reducing post-deployment failures by 90%",
+        "Strengthened service resilience through Kubernetes, Istio, and autoscaling, validating stability at 1M+ requests/minute via synthetic load tests",
+        "Introduced service registry, rate-limiting, and fault-injection testing, hardening system reliability during traffic surges",
+        "Implemented priority routing with Azure SQL, eliminating cross-datacenter timeouts and improving API reliability for critical services",
+        "Mentored junior developers through design reviews, improving team code quality and onboarding speed"
+      ],
+      "technologies": ["Java", "Spring Boot", "Kubernetes", "Istio", "Azure SQL", "Jenkins", "JUnit", "JMeter", "Microservices"]
+    },
+    {
+      "company": "Piramal Finance",
+      "title": "Software Engineer",
+      "location": "Bengaluru, KA, India",
+      "start_date": "August 2021",
+      "end_date": "August 2022",
+      "description": "Developed REST APIs and microservices for loan processing and partner integrations",
+      "achievements": [
+        "Designed REST APIs to streamline lead onboarding and loan creation, improving partner integration workflows",
+        "Implemented Splunk and Grafana dashboards with alerts, improving anomaly detection and enhancing incident response efficiency by 30% while ensuring service robustness during peak loads",
+        "Built Kafka-based file parsing microservice (MongoDB + REST) that accelerated partner processing",
+        "Automated daily reporting with cron-based MongoDB system to generate Excel reports, eliminating manual work and boosting operational efficiency"
+      ],
+      "technologies": ["REST APIs", "MongoDB", "Kafka", "Splunk", "Grafana", "Java", "Microservices"]
+    },
+    {
+      "company": "Baker Hughes",
+      "title": "Software Engineer",
+      "location": "Mumbai City, MH, India",
+      "start_date": "May 2020",
+      "end_date": "August 2021",
+      "description": "Developed test automation tools and upgraded microservices infrastructure",
+      "achievements": [
+        "Developed a modular REST-based Test Data Generator, reducing QA teams' database retrieval times and improving testing speed",
+        "Upgraded microservices (10K+ LOC) from Java 8 → 11, with full regression validation to ensure zero production regressions",
+        "Automated monitoring workflows with shell scripts for email alerts, reducing incident response time by 50%",
+        "Remediated OSS and SAST vulnerabilities, ensuring license compliance and reducing security risks"
+      ],
+      "technologies": ["Java", "REST APIs", "Shell Scripting", "Microservices", "Security"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "New York University (NYU)",
+      "degree": "Master of Science",
+      "field": "Computer Science",
+      "graduation_date": "December 2025",
+      "gpa": "",
+      "honors": [],
+      "relevant_coursework": []
+    },
+    {
+      "institution": "Vellore Institute of Technology (VIT)",
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science",
+      "graduation_date": "",
+      "gpa": "",
+      "honors": [],
+      "relevant_coursework": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "GenAI-Powered CLI Assistant for Log Debugging",
+      "description": "A GenAI-powered CLI assistant that automates log debugging and documentation retrieval using LangChain, AWS Bedrock Titan, and Guardrails. Integrated with RAG pipelines for root-cause tracing and system knowledge retrieval.",
+      "role": "Lead Developer",
+      "technologies": ["LangChain", "AWS Bedrock", "Titan", "DynamoDB", "S3", "OpenSearch", "RAG", "Guardrails", "Python"],
+      "highlights": [
+        "Cut incident resolution time by 40%",
+        "Accelerated semantic log similarity search 3× faster across millions of records",
+        "Improved developer triage accuracy through domain RAG pipelines",
+        "Integrated into internal incident workflows"
+      ],
+      "url": "",
+      "github": ""
+    },
+    {
+      "name": "Parallelized Embedding Pipeline",
+      "description": "Developed a high-performance embedding pipeline that processes data through AWS Bedrock Titan, stores in S3 Vector Store, and enables KNN search via OpenSearch",
+      "role": "Developer",
+      "technologies": ["AWS Bedrock", "Titan", "S3", "OpenSearch", "KNN", "Python"],
+      "highlights": [
+        "3× faster semantic similarity search",
+        "Scalable to millions of records",
+        "Parallelized processing architecture"
+      ],
+      "url": "",
+      "github": ""
+    },
+    {
+      "name": "Tier-0 Microservice for Walmart Canada Orders",
+      "description": "Owned and operated a critical microservice handling customer orders for Walmart Canada, ensuring high availability and reliability",
+      "role": "Software Engineer III",
+      "technologies": ["Java", "Spring Boot", "Kubernetes", "Istio", "Azure SQL", "Microservices"],
+      "highlights": [
+        "99.99% uptime with zero critical downtime incidents",
+        "Validated stability at 1M+ requests/minute",
+        "Served millions of users"
+      ],
+      "url": "",
+      "github": ""
+    },
+    {
+      "name": "Dynamic Filtering and Caching Microservice",
+      "description": "Designed and deployed a new backend microservice with advanced filtering and caching capabilities",
+      "role": "Developer",
+      "technologies": ["Java", "Spring Boot", "Caching", "Microservices"],
+      "highlights": [
+        "Boosted search conversion rates by 20%",
+        "Dynamic filtering capabilities",
+        "Optimized caching strategy"
+      ],
+      "url": "",
+      "github": ""
+    }
+  ],
+  "skills": {
+    "programming_languages": ["Java", "Python", "SQL", "Shell", "JavaScript", "HTML", "CSS"],
+    "frameworks": ["Spring Boot", "Looper", "LangChain"],
+    "cloud_platforms": ["AWS", "Azure"],
+    "aws_services": ["Bedrock", "Lambda", "DynamoDB", "S3", "Lex", "SES"],
+    "databases": ["PostgreSQL", "MongoDB", "DynamoDB", "OpenSearch", "Azure SQL"],
+    "messaging_streaming": ["Kafka"],
+    "llm_agent_systems": ["LangChain", "Retrieval-Augmented Generation (RAG)", "Multi-Agent Frameworks", "Guardrails"],
+    "infrastructure": ["Kubernetes", "Docker", "Terraform", "Spark", "Istio"],
+    "devops": ["Git", "Jenkins", "GitHub Actions"],
+    "monitoring": ["Prometheus", "Grafana", "Splunk"],
+    "testing": ["JUnit", "JMeter", "Load Testing", "Performance Testing", "Integration Testing", "Regression Testing"],
+    "tools": ["Postman"]
+  },
+  "certifications": [],
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "Fluent"
+    }
+  ],
+  "interests": [
+    "Scalable Systems Architecture",
+    "AI/ML and LLM Applications",
+    "Microservices Design",
+    "Cloud Infrastructure",
+    "DevOps and Automation"
+  ]
+}
