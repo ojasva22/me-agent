@@ -292,7 +292,7 @@ def get_bedrock_llm_for_grounding(model_id: str | None = None) -> ChatBedrock:
     try:
         llm = get_bedrock_llm(
             model_id=model_id,
-            temperature=0.1,  # Low temperature for factual responses
+            temperature=0.3,  # Low temperature for factual responses
             max_tokens=2048
         )
         print(f"[LLM] ✓ Grounding LLM ready")
