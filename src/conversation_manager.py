@@ -34,10 +34,11 @@ class ConversationManager:
             ttl_days: Days before conversation expires (for TTL)
         """
         self.table_name = table_name or os.getenv("DYNAMODB_TABLE_NAME", "me-agent-conversations")
-        self.region_name = region_name or os.getenv("AWS_DEFAULT_REGION", "us-east-2")
+        # In Lambda, use AWS_REGION; otherwise fall back to AWS_DEFAULT_REGION or default
+        self.region_name = region_name or os.getenv("AWS_REGION") or os.getenv("AWS_DEFAULT_REGION", "us-east-2")
         self.ttl_days = ttl_days
         self.dynamodb = boto3.resource("dynamodb", region_name=self.region_name)
-        self.table = self.dynamodb.Table(table_name)
+        self.table = self.dynamodb.Table(self.table_name)  # Use self.table_name, not table_name parameter
         self._ensure_table_exists()
     
     def _ensure_table_exists(self):

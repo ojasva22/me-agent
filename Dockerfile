@@ -9,5 +9,11 @@ RUN pip install -r requirements.txt
 # Copy function code
 COPY lambda_handler.py ${LAMBDA_TASK_ROOT}
 
-# Set the CMD to your handler (could also be done as a parameter override outside of the Dockerfile)
-CMD [ "lambda_handler.handler" ]
+# Copy src directory (required for imports)
+COPY src/ ${LAMBDA_TASK_ROOT}/src/
+
+# Copy data directory (required for profile.json)
+COPY data/ ${LAMBDA_TASK_ROOT}/data/
+
+# Set the CMD to your handler
+CMD [ "lambda_handler.lambda_handler" ]
